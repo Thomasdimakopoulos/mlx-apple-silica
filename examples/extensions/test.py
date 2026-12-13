@@ -1,6 +1,8 @@
 import mlx.core as mx
 from mlx_sample_extensions import axpby
 
+import utils.transport
+import utils.session
 a = mx.ones((3, 4))
 b = mx.ones((3, 4))
 c = axpby(a, b, 4.0, 2.0, stream=mx.cpu)
